@@ -8385,7 +8385,7 @@ static void b43_supported_bands(struct b43_wldev *dev, bool *have_2ghz_phy,
 	case 0x435f: /* BCM6362 */
 	case 0x4331: /* BCM4331 */
 	case 0x4359: /* BCM43228 */
-	case 0x43a0: /* BCM4360 */
+	case 0x43a0: case 0x4360: /* BCM4360 */
 	case 0x43b1: /* BCM4352 */
 		/* Dual band devices */
 		*have_2ghz_phy = true;
